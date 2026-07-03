@@ -1,0 +1,1 @@
+from qwenllm/qwen3-asr:latest
